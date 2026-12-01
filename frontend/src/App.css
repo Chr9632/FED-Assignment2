@@ -1,0 +1,159 @@
+#root {
+    min-height: 100vh;
+}
+
+/* Navigation */
+
+.navbar {
+    background-color: #1e293b;
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+    .navbar h2 {
+        width: 100%;
+        margin: 0;
+        font-size: 24px;
+    }
+
+    .navbar p {
+        width: 100%;
+        margin: 0;
+        color: #cbd5e1;
+    }
+
+    .navbar a {
+        color: white;
+        text-decoration: none;
+        padding: 8px 10px;
+        border-radius: 5px;
+    }
+
+        .navbar a:hover {
+            background-color: #475569;
+        }
+
+    .navbar button {
+        background-color: #dc2626;
+        margin-left: auto;
+    }
+
+        .navbar button:hover {
+            background-color: #b91c1c;
+        }
+
+/* Page layout */
+
+#root > div {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000012;
+    overflow-x: auto;
+}
+
+/* Forms */
+
+form {
+    max-width: 550px;
+}
+
+    form > div {
+        margin-bottom: 16px;
+    }
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+    color: #1e293b;
+}
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+        outline: 2px solid #93c5fd;
+        border-color: #2563eb;
+    }
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* Buttons */
+
+button {
+    padding: 10px 18px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+    button:hover:not(:disabled) {
+        background-color: #1d4ed8;
+    }
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #1e293b;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+tbody tr:hover {
+    background-color: #e2e8f0;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px;
+        gap: 8px;
+    }
+
+    #root > div {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+    }
+}
